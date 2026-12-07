@@ -1,0 +1,7 @@
+.idea/
+target/
+*.iml
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+# dossier de config : rendu sous forme de zip (calculatrice-config-repo.zip), avec son .git
+calculatrice-config-repo/
