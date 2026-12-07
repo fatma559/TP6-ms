@@ -33,11 +33,11 @@ configuration ne changent pas. La limite `calcul.max-operande` du dépôt de con
 ![postman](captures/02-postman-grpc.png)
 
 **3. historique-service appelle calcul-service en gRPC : les appels alternent entre les deux instances**
+
+**5. Erreur gRPC : division par 0 (statut INVALID_ARGUMENT)**
 ![repartition](captures/03-repartition-grpc.png)
 
 **4. Eureka : chaque instance de calcul-service publie sa métadonnée `grpc.port` (9091 et 9093)**
-
-**5. Erreur gRPC : division par 0 (statut INVALID_ARGUMENT)**
 ![eureka](captures/04-eureka-metadonnees.png)
 
 ## Historique du dépôt de configuration
