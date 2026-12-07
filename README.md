@@ -34,6 +34,7 @@ configuration ne changent pas. La limite `calcul.max-operande` du dépôt de con
 
 **3. historique-service appelle calcul-service en gRPC : les appels alternent entre les deux instances**
 ![repartition](captures/03-repartition-grpc.png)
+
 **4. Erreur gRPC : division par 0 (statut INVALID_ARGUMENT)**
 ![repartition](captures/05-postman-erreur.png)
 
